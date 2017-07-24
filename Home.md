@@ -118,21 +118,21 @@ Use cases:
 
 * Pay type: application/vnd.org.dubanerjee.payroll.pay-type.v1+json
 
-** Hourly:
+  * Hourly:
 
     {
         "type": "Hourly",
         "hourlyRate": 15.00
     }
 
-** Salary:
+  * Salary:
 
     {
         "type": "Salary",
         "monthlySalary": 3000.00
     }
 
-** Commissioned:
+  * Commissioned:
 
     {
         "type": "Commission",
