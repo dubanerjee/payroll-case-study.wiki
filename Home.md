@@ -75,6 +75,8 @@ Use cases:
         }
     }
 
+# Post Timecard
+
 **Mime-type**: application/vnd.org.dubanerjee.payroll.time-card.v1+json
 
     {
@@ -82,6 +84,8 @@ Use cases:
         "date": "2017-07-23",
         "hours": 10.0
     }
+
+# Post Sales Receipt
 
 **Mime-type**: application/vnd.org.dubanerjee.payroll.sales-receipt.v1+json
 
@@ -91,10 +95,48 @@ Use cases:
         "amount": 150.00
     }
 
+# Post Service Charge
+
 **Mime-type**: application/vnd.org.dubanerjee.payroll.union-service-charge.v1+json
 
     {
         "memberId": "2345",
         "amount": 50.00
+    }
+
+# Change Employee Details
+
+* Name: **Mime-type**: text/plain
+* Address: **Mime-type**: application/vnd.org.dubanerjee.payroll.address.v1+json
+
+    {
+            "street": "123 Main St.",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77407"
+    }
+
+* Pay type: application/vnd.org.dubanerjee.payroll.pay-type.v1+json
+
+** Hourly:
+
+    {
+        "type": "Hourly",
+        "hourlyRate": 15.00
+    }
+
+** Salary:
+
+    {
+        "type": "Salary",
+        "monthlySalary": 3000.00
+    }
+
+** Commissioned:
+
+    {
+        "type": "Commission",
+        "monthlySalary": 3000.00,
+        "commissionRate": 50.00
     }
 
