@@ -18,3 +18,53 @@ Use cases:
 5. Post a union service charge
 6. Change employee details (e.g., hourly rate, dues rate, etc.)
 7. Run the payroll for today.
+
+# Add a new employee
+
+*Mime-type*: application/vnd.org.dubanerjee.payroll.add-employee.v1+json
+
+{
+    "id": "1234",
+    "name": "John Doe",
+    "address": {
+        "street": "123 Main St.",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77407"
+    },
+    "payType": {
+        "type": "Hourly",
+        "hourlyRate": 15.00
+    }
+}
+
+{
+    "id": "1234",
+    "name": "John Doe",
+    "address": {
+        "street": "123 Main St.",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77407"
+    },
+    "payType": {
+        "type": "Salary",
+        "monthlySalary": 3000.00
+    }
+}
+
+{
+    "id": "1234",
+    "name": "John Doe",
+    "address": {
+        "street": "123 Main St.",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77407"
+    },
+    "payType": {
+        "type": "Commission",
+        "monthlySalary": 3000.00,
+        "commissionRate": 50.00
+    }
+}
