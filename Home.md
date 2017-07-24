@@ -173,7 +173,7 @@ Use cases:
 **Join:**
 
     {
-        "membership": "Join",
+        "membership": "Active",
         "memberId": "12345",
         "dues": 15.00
     }
