@@ -21,7 +21,7 @@ Use cases:
 
 # Add a new employee
 
-*Mime-type*: application/vnd.org.dubanerjee.payroll.add-employee.v1+json
+**Mime-type**: application/vnd.org.dubanerjee.payroll.add-employee.v1+json
 
 **Sample: Add new hourly employee**
 
