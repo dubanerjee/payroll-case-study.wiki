@@ -117,20 +117,22 @@ Use cases:
     }
 
 * Pay type: application/vnd.org.dubanerjee.payroll.pay-type.v1+json
-  * Hourly:
+
+**Hourly:**
+
     {
         "type": "Hourly",
         "hourlyRate": 15.00
     }
 
-  * Salary:
+**Salary:**
 
     {
         "type": "Salary",
         "monthlySalary": 3000.00
     }
 
-  * Commissioned:
+**Commissioned:**
 
     {
         "type": "Commission",
@@ -138,3 +140,46 @@ Use cases:
         "commissionRate": 50.00
     }
 
+* Pay method: application/vnd.org.dubanerjee.payroll.pay-method.v1+json
+
+**Hold:**
+
+    {
+        "method": "Hold"
+    }
+
+**Direct Deposit:**
+
+    {
+        "method": "Direct",
+        "bank": "1st Bank",
+        "account": "12345"
+    }
+
+**Mail:**
+
+    {
+        "method": "Mail",
+        "address": {
+            "street": "123 Main St.",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77407"
+        }
+    }
+
+* Union Membership: application/vnd.org.dubanerjee.payroll.union-membership.v1+json
+
+**Join:**
+
+    {
+        "membership": "Join",
+        "memberId": "12345",
+        "dues": 15.00
+    }
+
+**Withdraw:**
+
+    {
+        "membership": "None"
+    }
