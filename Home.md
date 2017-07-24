@@ -8,3 +8,13 @@ Specification:
 * Employees can select their method of payment. They may have their paychecks mailed to the postal address of their choice, have their paychecks held for pickup by the paymaster, or request that their paychecks be directly deposited into the bank account of their choice.
 * Some employees belong to the union. Their employee record has a field for the weekly dues rate. Their dues must be deducted from their pay. Also, the union may assess service charges against individual union members from time to time. These service charges are submitted by the union on a weekly basis and must be deducted from the appropriate employee's next pay amount.
 * The payroll application with run once each working day an dpay the appropriate employees on that day. The system will be told what date the employees are to be paid to, so it will generate payments for records from the last time the employee was paid up to the specified date.
+
+Use cases:
+
+1. Add a new employee
+2. Delete an employee
+3. Post a time card
+4. Post a sales receipt
+5. Post a union service charge
+6. Change employee details (e.g., hourly rate, dues rate, etc.)
+7. Run the payroll for today.
