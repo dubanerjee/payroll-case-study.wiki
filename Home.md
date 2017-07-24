@@ -26,7 +26,7 @@ Use cases:
 **Sample: Add new hourly employee**
 
     {
-        "id": "1234",
+        "employeeId": "1234",
         "name": "John Doe",
         "address": {
             "street": "123 Main St.",
@@ -43,7 +43,7 @@ Use cases:
 **Sample: Add new salaried employee**
 
     {
-        "id": "1234",
+        "employeeId": "1234",
         "name": "John Doe",
         "address": {
             "street": "123 Main St.",
@@ -60,7 +60,7 @@ Use cases:
 **Sample: Add new commissioned employee**
 
     {
-        "id": "1234",
+        "employeeId": "1234",
         "name": "John Doe",
         "address": {
             "street": "123 Main St.",
@@ -73,4 +73,12 @@ Use cases:
             "monthlySalary": 3000.00,
             "commissionRate": 50.00
         }
+    }
+
+**Mime-type**: application/vnd.org.dubanerjee.payroll.time-card.v1+json
+
+    {
+        "employeeId": "1234",
+        "date": "2017-07-23",
+        "hours": 10.0
     }
