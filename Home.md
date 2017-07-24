@@ -23,6 +23,8 @@ Use cases:
 
 *Mime-type*: application/vnd.org.dubanerjee.payroll.add-employee.v1+json
 
+**Sample: Add new hourly employee**
+
     {
         "id": "1234",
         "name": "John Doe",
@@ -38,33 +40,37 @@ Use cases:
         }
     }
 
-{
-    "id": "1234",
-    "name": "John Doe",
-    "address": {
-        "street": "123 Main St.",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77407"
-    },
-    "payType": {
-        "type": "Salary",
-        "monthlySalary": 3000.00
-    }
-}
+**Sample: Add new salaried employee**
 
-{
-    "id": "1234",
-    "name": "John Doe",
-    "address": {
-        "street": "123 Main St.",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77407"
-    },
-    "payType": {
-        "type": "Commission",
-        "monthlySalary": 3000.00,
-        "commissionRate": 50.00
+    {
+        "id": "1234",
+        "name": "John Doe",
+        "address": {
+            "street": "123 Main St.",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77407"
+        },
+        "payType": {
+            "type": "Salary",
+            "monthlySalary": 3000.00
+        }
     }
-}
+
+**Sample: Add new commissioned employee**
+
+    {
+        "id": "1234",
+        "name": "John Doe",
+        "address": {
+            "street": "123 Main St.",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77407"
+        },
+        "payType": {
+            "type": "Commission",
+            "monthlySalary": 3000.00,
+            "commissionRate": 50.00
+        }
+    }
