@@ -82,3 +82,19 @@ Use cases:
         "date": "2017-07-23",
         "hours": 10.0
     }
+
+**Mime-type**: application/vnd.org.dubanerjee.payroll.sales-receipt.v1+json
+
+    {
+        "employeeId": "1234",
+        "date": "2017-07-23",
+        "amount": 150.00
+    }
+
+**Mime-type**: application/vnd.org.dubanerjee.payroll.union-service-charge.v1+json
+
+    {
+        "memberId": "2345",
+        "amount": 50.00
+    }
+
