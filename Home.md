@@ -23,20 +23,20 @@ Use cases:
 
 *Mime-type*: application/vnd.org.dubanerjee.payroll.add-employee.v1+json
 
-{
-    "id": "1234",
-    "name": "John Doe",
-    "address": {
-        "street": "123 Main St.",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77407"
-    },
-    "payType": {
-        "type": "Hourly",
-        "hourlyRate": 15.00
+    {
+        "id": "1234",
+        "name": "John Doe",
+        "address": {
+            "street": "123 Main St.",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77407"
+        },
+        "payType": {
+            "type": "Hourly",
+            "hourlyRate": 15.00
+        }
     }
-}
 
 {
     "id": "1234",
