@@ -117,9 +117,7 @@ Use cases:
     }
 
 * Pay type: application/vnd.org.dubanerjee.payroll.pay-type.v1+json
-
   * Hourly:
-
     {
         "type": "Hourly",
         "hourlyRate": 15.00
